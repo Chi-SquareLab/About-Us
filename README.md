@@ -26,7 +26,7 @@ We study what tabular foundation models can learn from a few labeled examples, h
 
 | Project | What you can explore |
 | --- | --- |
-| <img src="assets/icons/survival.svg" width="18" height="18" align="absmiddle" alt=""> **Neu** | A lightweight tabular foundation model designed for efficient in-context learning and general-purpose prediction. |
+| <img src="assets/icons/survival.svg" width="18" height="18" align="absmiddle" alt=""> [Neu](https://github.com/MiyagiHazuki/Neu) | A lightweight tabular foundation model with a compact architecture and efficient in-context learning. |
 | <img src="assets/icons/survival.svg" width="18" height="18" align="absmiddle" alt=""> [SurvTFM](https://chi-squarelab.github.io/products/survtfm/) | A tabular survival model and local workspace for time-to-event prediction and inference. |
 | <img src="assets/icons/weather.svg" width="18" height="18" align="absmiddle" alt=""> [Typhoon Lab](https://chi-squarelab.github.io/products/typhoon-lab/) | A study of how past forecast errors can inform typhoon track corrections and uncertainty regions. |
 | <img src="assets/icons/treatment.svg" width="18" height="18" align="absmiddle" alt=""> [Treatment Effect Estimation](https://chi-squarelab.github.io/products/treatment-effect-estimation/) | A benchmark protocol for testing whether tabular models can estimate how treatment effects vary across groups. |
