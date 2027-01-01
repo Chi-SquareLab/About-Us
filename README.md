@@ -59,6 +59,7 @@ We study what tabular foundation models can learn from a few labeled examples, h
 | YAO Junzhe | The Hong Kong Polytechnic University |
 | YING Chao | The Hong Kong Polytechnic University |
 | YU Xinyang | The Hong Kong Polytechnic University |
+| ZHENG Yangzi | Peking University |
 
 ### <img src="assets/icons/advisors.svg" width="20" height="20" align="absmiddle" alt=""> Advisors
 
@@ -66,3 +67,5 @@ We study what tabular foundation models can learn from a few labeled examples, h
 | --- | --- |
 | HAN Ruijian | The Hong Kong Polytechnic University |
 | HUANG Jian | The Hong Kong Polytechnic University |
+| JIANG Binyan | The Hong Kong Polytechnic University |
+| YAO Qiwei | London School of Economics and Political Science |
